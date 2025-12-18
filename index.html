@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Persol - Premium Eyewear-greatRed-theme</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--  nav Header, navbar section -->
+    <header>
+      <div class="logo">
+        <img
+          src="persol-img-gallery/logo.PNG"
+          alt="Logo"
+          style="height: 40px; margin-right: 8px"
+        />Persol
+      </div>
+      <nav>
+        <a href="#hero">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+        <a href="#products">Shop</a>
+      </nav>
+      <div class="icons">
+        &#128722;
+        <span class="visitor">Visitors: <span id="count">0</span></span>
+      </div>
+    </header>
+
+    <!-- Hero intro text section -->
+    <section class="hero" id="hero">
+      <div class="hero-text">
+        <h4>The Premium Eyewear Store</h4>
+        <h1>We See the Future In Different Lens</h1>
+        <p>
+          Explore luxury sunglasses, optical frames and contact lenses from the
+          world's finest brands.
+        </p>
+        <a href="#products" class="btn">Shop Collection</a>
+      </div>
+    </section>
+
+    <!-- Products section -->
+    <section class="products" id="products">
+      <h2>Our Eyewear Collection</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="versace">versace</button>
+        <button class="filter-btn" data-filter="persol">Persol</button>
+        <button class="filter-btn" data-filter="gucci">Gucci</button>
+        <button class="filter-btn" data-filter="armani">Armani</button>
+        <button class="filter-btn" data-filter="chanel">Chanel</button>
+        <button class="filter-btn" data-filter="sunglasses">Sunglasses</button>
+        <button class="filter-btn" data-filter="frames">Optical Frames</button>
+        <button class="filter-btn" data-filter="contacts">
+          Contact Lenses
+        </button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Product 1 -->
+        <div
+          class="product-card show"
+          data-brand="versace"
+          data-category="sunglasses"
+        >
+          <img
+            src="persol-img-gallery/versace-blue.JPG"
+            alt="versace Aviator"
+          />
+
+          <div class="product-info">
+            <div class="brand-tag">versace</div>
+            <h3>Aviator Classic RB3025</h3>
+            <div class="price">$179</div>
+            <p class="short-desc">
+              Iconic pilot sunglasses with crystal blue lenses. <br />UV400
+              protection. Timeless since 1937.
+            </p>
+
+            <div class="actions">
+              <a href="#" class="btn btn-small">Buy Now</a>
+              <label
+                ><input type="checkbox" class="compare-checkbox" data-id="1" />
+                Compare</label
+              >
+            </div>
+            <a href="specs/versace.docx" download class="btn-line"
+              >Download (docx)</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div
+          class="product-card show"
+          data-brand="persol"
+          data-category="frames"
+        >
+          <img src="persol-img-gallery/persol.JPG" alt="persol" />
+
+          <div class="product-info">
+            <div class="brand-tag">persol</div>
+            <h3>Holbrook Prizm</h3>
+            <div class="price">$189</div>
+            <p class="short-desc">
+              Lightweight O-Matter frame with Prizm lenses for enhanced color
+              and contrast.
+            </p>
+            <div class="actions">
+              <a href="#" class="btn btn-small">Buy Now</a>
+
+              <label
+                ><input type="checkbox" class="compare-checkbox" data-id="2" />
+                Compare</label
+              >
+            </div>
+            <a href="specs/persol-holbrook.docx" download class="btn-line"
+              >Download (docx)</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div
+          class="product-card show"
+          data-brand="gucci"
+          data-category="frames"
+        >
+          <img src="persol-img-gallery/gucci.JPG" alt="Gucci G61S" />
+
+          <div class="product-info">
+            <div class="brand-tag">Gucci</div>
+            <h3>G1S Square transparent lens</h3>
+            <div class="price">$320</div>
+            <p class="short-desc">
+              Bold acetate optical frame with signature Gucci detailing and
+              premium lenses.
+            </p>
+            <div class="actions">
+              <a href="#" class="btn btn-small">Buy Now</a>
+              <label
+                ><input type="checkbox" class="compare-checkbox" data-id="3" />
+                Compare</label
+              >
+            </div>
+            <a href="specs/gucci-gg0061s.docx" download class="btn-line"
+              >Download Specs</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div
+          class="product-card show"
+          data-brand="armani"
+          data-category="sunglasses"
+        >
+          <img src="persol-img-gallery/armani-dark.WEBP" alt="armani" />
+          <div class="product-info">
+            <div class="brand-tag">armani</div>
+            <h3>P67 Original</h3>
+            <div class="price">$295</div>
+            <p class="short-desc">
+              Handcrafted Italian sunglasses featuring the iconic Supreme Arrow
+              hinge.
+            </p>
+            <div class="actions">
+              <a href="#" class="btn btn-small">Buy Now</a>
+              <label
+                ><input type="checkbox" class="compare-checkbox" data-id="4" />
+                Compare</label
+              >
+            </div>
+            <a href="specs/persol-po0649.docx" download class="btn-line"
+              >Download Specs</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div
+          class="product-card show"
+          data-brand="chanel"
+          data-category="sunglasses"
+        >
+          <img
+            src="persol-img-gallery/chanel-dark.JPG"
+            alt="chanel dark shade"
+          />
+          <div class="product-info">
+            <div class="brand-tag">chanel</div>
+            <h3>17WV tinted</h3>
+            <div class="price">$260</div>
+            <p class="short-desc">
+              Elegant chanel eyewear with minimalist design and lightweight
+              comfort.
+            </p>
+            <div class="actions">
+              <a href="#" class="btn btn-small">Buy Now</a>
+              <label
+                ><input type="checkbox" class="compare-checkbox" data-id="5" />
+                Compare</label
+              >
+            </div>
+            <a href="specs/prada-pr17wv.docx" download class="btn-line"
+              >Download Specs</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div
+          class="product-card show"
+          data-brand="persol"
+          data-category="contacts"
+        >
+          <img
+            src="persol-img-gallery/contact-lens.jpg"
+            alt="persol contact lens"
+          />
+          <div class="product-info">
+            <div class="brand-tag">persol</div>
+            <h3>3d RX5184</h3>
+            <div class="price">$155</div>
+            <p class="short-desc">
+              Classic 3d transparent contact lens redesigned for everyday
+              prescription wear.
+            </p>
+            <div class="actions">
+              <a href="#" class="btn btn-small">Buy Now</a>
+              <label
+                ><input type="checkbox" class="compare-checkbox" data-id="6" />
+                Compare</label
+              >
+            </div>
+            <a href="specs/rayban-rx5184.docx" download class="btn-line"
+              >Download Specs</a
+            >
+          </div>
+        </div>
+
+        <!-- you can add more products here -->
+      </div>
+
+      <!-- Comparison Table section-->
+      <div class="comparison-table" id="comparisonTable">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th id="compareHeaders"></th>
+            </tr>
+          </thead>
+          <tbody id="compareBody"></tbody>
+        </table>
+        <button class="clear-compare" onclick="clearComparison()">
+          Clear Comparison
+        </button>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about" id="about">
+      <h2>About Persol</h2>
+      <p class="about-intro">
+        Persol is a premium eyewear destination dedicated to craftsmanship,
+        innovation, and timeless style.
+      </p>
+
+      <div class="about-grid">
+        <div class="about-box">
+          <h3>Our Heritage</h3>
+          <p>
+            Founded in Italy, Persol is known for hand-crafted frames, iconic
+            design, and the legendary Supreme Arrow hinge that defines our
+            identity.
+          </p>
+        </div>
+
+        <div class="about-box">
+          <h3>Quality & Craftsmanship</h3>
+          <p>
+            Each frame is made using premium materials, ensuring comfort,
+            durability, and optical precision trusted worldwide.
+          </p>
+        </div>
+
+        <div class="about-box">
+          <h3>Our Vision</h3>
+          <p>
+            We believe eyewear is more than an accessory — it’s a statement of
+            personality, confidence, and vision for the future.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact us Section -->
+
+    <section class="contact" id="contact">
+      <h2>Contact us</h2>
+
+      <div
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          gap: 30px;
+          justify-content: center;
+          align-items: flex-start;
+          margin-top: 30px;
+        "
+      >
+        <!-- Contact Details -->
+        <div style="flex: 1; min-width: 250px">
+          <h3 style="text-align: left; margin-bottom: 20px; font-size: 14px">
+            Contact Information
+          </h3>
+
+          <p style="text-align: left; margin: 15px 0">
+            <strong>Email:</strong><br />
+            <a href="mailto:support@timekeeper.com">aby17095@gmail.com</a>
+          </p>
+
+          <p style="text-align: left; margin: 15px 0">
+            <strong>Phone:</strong><br />
+            <a href="tel:+1234567890">+234 000-000</a>
+          </p>
+
+          <p style="text-align: left; margin: 15px 0">
+            <strong>Address:</strong><br />
+            Aptech wuse 2
+          </p>
+        </div>
+
+        <!-- Map -->
+        <div style="flex: 1; min-width: 300px">
+          <h3 style="text-align: center; margin-bottom: 10px; font-size: 14px">
+            Location
+          </h3>
+
+          <div
+            style="
+              height: 350px;
+              border-radius: 10px;
+              overflow: hidden;
+              box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            "
+          >
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3939.775941865457!2d7.466121873529037!3d9.084165088126035!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0aefe1000043%3A0x8fa7c6e3bd08297!2sAptech%20Computer%20Education!5e0!3m2!1sen!2sng!4v1765953886120!5m2!1sen!2sng"
+              width="100%"
+              height="100%"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom ticker -->
+    <div
+      id="ticker"
+      style="
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background: #e74c3c;
+        color: white;
+        padding: 10px 0;
+        overflow: hidden;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        z-index: 1000;
+      "
+    >
+      <div
+        id="tickerContent"
+        style="display: inline-block; white-space: nowrap; padding-left: 100%"
+      >
+        Loading date, time & location...
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h3>Persol</h3>
+          <p>
+            Premium eyewear crafted for clarity, <br />comfort, and timeless
+            style.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#hero">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact</a>
+          <a href="#products">Shop</a>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>
+            Email:<a href="mailto:support@timekeeper.com"
+              >aby17095@gmail.com</a
+            >
+          </p>
+          <p>Phone: <a href="tel:+1234567890">+234 000-000</a></p>
+          <p>Address: wuse 2 Nigeria</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2025 Persol Eyewear. All rights reserved.
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
